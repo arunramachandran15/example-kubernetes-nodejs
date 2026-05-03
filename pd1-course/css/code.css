@@ -1,0 +1,72 @@
+/* Code blocks — shared styling for every code sample on every page */
+
+.code-block {
+  background: #0e1a2b;
+  color: #e6edf7;
+  border-radius: var(--radius-md);
+  margin: 12px 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid #1c2c47;
+}
+[data-theme="dark"] .code-block { box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); }
+
+.code-block .code-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #112038;
+  padding: 8px 14px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8aa0c2;
+  border-bottom: 1px solid #1c2c47;
+}
+.code-block .code-bar .lang { color: #6fb1ff; font-weight: 700; }
+.code-block .code-bar .filename { color: #c8d2e4; text-transform: none; letter-spacing: 0; }
+.code-block .code-bar .copy-btn {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid #25344f;
+  color: #8aa0c2;
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.code-block .code-bar .copy-btn:hover { color: #fff; border-color: var(--sf-blue); }
+
+.code-block pre {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  white-space: pre;
+}
+.code-block pre code { white-space: pre; }
+
+/* Syntax token coloring — applied via JS regex highlighter */
+.tok-kw    { color: #c084fc; font-weight: 600; }   /* keyword */
+.tok-type  { color: #5eead4; }                     /* type / class */
+.tok-str   { color: #ffd28a; }                     /* string */
+.tok-num   { color: #ff9a3c; }                     /* number */
+.tok-com   { color: #6e7e9a; font-style: italic; } /* comment */
+.tok-fn    { color: #6fb1ff; }                     /* function */
+.tok-anno  { color: #ffd166; font-weight: 600; }   /* @annotation */
+.tok-tag   { color: #ff7eb6; }                     /* xml/html tag */
+.tok-attr  { color: #facc15; }                     /* attribute */
+.tok-prop  { color: #d2a8ff; }                     /* property */
+.tok-op    { color: #c8d2e4; }                     /* operator */
+
+.inline-code {
+  font-family: var(--font-mono);
+  background: var(--bg-soft);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  color: var(--sf-cyan);
+  border: 1px solid var(--border);
+}
+[data-theme="dark"] .inline-code { color: #7fb6ff; }
